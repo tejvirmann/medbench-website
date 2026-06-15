@@ -27,13 +27,25 @@ const POINTS = [
   "Changes nothing about your HIPAA posture",
 ];
 
+const BADGES = ["HIPAA-safe", "IHE-aligned (DICOM)", "Zero PHI egress"];
+
 export default function Security() {
   return (
     <section id="security" className="border-b border-border bg-cream-deep">
       <div className="mx-auto max-w-6xl px-6 py-20 md:py-28">
         <div className="grid gap-12 md:grid-cols-2 md:items-center">
           <div>
-            <h2 className="font-serif text-3xl text-forest sm:text-4xl">
+            <div className="flex flex-wrap gap-2">
+              {BADGES.map((badge) => (
+                <span
+                  key={badge}
+                  className="rounded-full border border-sage/40 bg-sage-light px-3 py-1 text-xs font-semibold text-sage-dark"
+                >
+                  {badge}
+                </span>
+              ))}
+            </div>
+            <h2 className="mt-4 font-serif text-3xl text-forest sm:text-4xl">
               Nothing that identifies a patient ever leaves your building
             </h2>
             <p className="mt-4 text-lg text-forest-soft">

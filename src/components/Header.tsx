@@ -1,7 +1,7 @@
 "use client";
 
 import { useState } from "react";
-import { NAV_LINKS, PILOT_MAILTO } from "@/lib/site";
+import { NAV_LINKS } from "@/lib/site";
 
 function LogoMark() {
   return (
@@ -60,7 +60,7 @@ export default function Header() {
 
         <div className="hidden md:block">
           <a
-            href={PILOT_MAILTO}
+            href="#contact"
             className="rounded-full bg-sage px-5 py-2.5 text-sm font-semibold text-cream transition-colors hover:bg-sage-dark"
           >
             Request a Pilot
@@ -92,7 +92,7 @@ export default function Header() {
               </a>
             ))}
             <a
-              href={PILOT_MAILTO}
+              href="#contact"
               onClick={() => setOpen(false)}
               className="rounded-full bg-sage px-5 py-2.5 text-center text-sm font-semibold text-cream"
             >

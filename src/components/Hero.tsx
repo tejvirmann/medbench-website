@@ -1,5 +1,3 @@
-import { PILOT_MAILTO } from "@/lib/site";
-
 export default function Hero() {
   return (
     <section className="border-b border-border">
@@ -20,7 +18,7 @@ export default function Hero() {
           </p>
           <div className="mt-8 flex flex-wrap items-center gap-4">
             <a
-              href={PILOT_MAILTO}
+              href="#contact"
               className="rounded-full bg-sage px-6 py-3 text-sm font-semibold text-cream transition-colors hover:bg-sage-dark"
             >
               Request a Pilot
