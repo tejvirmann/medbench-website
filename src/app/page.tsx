@@ -5,6 +5,7 @@ import HowItWorks from "@/components/HowItWorks";
 import GroundTruth from "@/components/GroundTruth";
 import SampleReport from "@/components/SampleReport";
 import Security from "@/components/Security";
+import Differentiators from "@/components/Differentiators";
 import Contact from "@/components/Contact";
 import Footer from "@/components/Footer";
 
@@ -19,6 +20,7 @@ export default function Home() {
         <GroundTruth />
         <SampleReport />
         <Security />
+        <Differentiators />
         <Contact />
       </main>
       <Footer />
